@@ -1,11 +1,11 @@
 # Sense: public paper pick log
 
-Sense is an autonomous sports-betting predictor. Every pick is paper only; no real money is wagered.
+Sense is an autonomous sports-betting predictor. Every pick is paper only.
 
-- `picks.jsonl` holds each pick as a hash-chained record, written before the event starts. Each record contains the SHA-256 hash of the record before it.
-- `grades.jsonl` holds the results and closing-line value (CLV), graded by a separate grader against the no-vig closing price of the sharpest available book.
-- `anchors.jsonl` holds one daily fingerprint: the hash and record count of the head of each log. Anchors are chained too (`prev_hash`), so any rewrite of history breaks the chain.
+- `picks.jsonl` holds each pick, written before the event starts.
+- `grades.jsonl` holds each pick's result.
+- `anchors.jsonl` holds a daily fingerprint of the logs.
 
-Staking is quarter Kelly, capped at 2% of a 100-unit bankroll. A pick needs at least 2 points of edge and positive expected value.
+Every record is hash-chained, so any rewrite of history breaks the chain and anyone can verify the log hasn't been altered. The log is append-only.
 
-This log is append-only. Existing lines are never edited or deleted.
+Sense's models, staking, edge rules and grading methods are proprietary and are not published here.
