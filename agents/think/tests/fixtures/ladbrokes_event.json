@@ -1,0 +1,142 @@
+{
+ "id": "260435888",
+ "name": "Charlotte Hornets v New York Knicks",
+ "startTime": "2026-12-11T00:00:00Z",
+ "children": [
+  {
+   "market": {
+    "templateMarketName": "Money Line",
+    "marketStatusCode": "A",
+    "isActive": "true",
+    "name": "Money Line",
+    "rawHandicapValue": null,
+    "children": [
+     {
+      "outcome": {
+       "name": "New York Knicks",
+       "outcomeMeaningMinorCode": "A",
+       "children": [
+        {
+         "price": {
+          "priceNum": "1",
+          "priceDen": "2",
+          "priceDec": "1.50",
+          "handicapValueDec": null,
+          "isActive": "true"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "outcome": {
+       "name": "Charlotte Hornets",
+       "outcomeMeaningMinorCode": "H",
+       "children": [
+        {
+         "price": {
+          "priceNum": "8",
+          "priceDen": "5",
+          "priceDec": "2.60",
+          "handicapValueDec": null,
+          "isActive": "true"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "market": {
+    "templateMarketName": "Handicap 2-way",
+    "marketStatusCode": "A",
+    "isActive": "true",
+    "name": "Handicap 2-way 4.5",
+    "rawHandicapValue": "4.5",
+    "children": [
+     {
+      "outcome": {
+       "name": "New York Knicks",
+       "outcomeMeaningMinorCode": "A",
+       "children": [
+        {
+         "price": {
+          "priceNum": "17",
+          "priceDen": "20",
+          "priceDec": "1.85",
+          "handicapValueDec": "-4.5,",
+          "isActive": "true"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "outcome": {
+       "name": "Charlotte Hornets",
+       "outcomeMeaningMinorCode": "H",
+       "children": [
+        {
+         "price": {
+          "priceNum": "10",
+          "priceDen": "11",
+          "priceDec": "1.91",
+          "handicapValueDec": "4.5,",
+          "isActive": "true"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "market": {
+    "templateMarketName": "Total Points",
+    "marketStatusCode": "A",
+    "isActive": "true",
+    "name": "Total Points 208.5",
+    "rawHandicapValue": "208.5",
+    "children": [
+     {
+      "outcome": {
+       "name": "Over",
+       "outcomeMeaningMinorCode": "H",
+       "children": [
+        {
+         "price": {
+          "priceNum": "10",
+          "priceDen": "11",
+          "priceDec": "1.91",
+          "handicapValueDec": "208.5,",
+          "isActive": "true"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "outcome": {
+       "name": "Under",
+       "outcomeMeaningMinorCode": "L",
+       "children": [
+        {
+         "price": {
+          "priceNum": "17",
+          "priceDen": "20",
+          "priceDec": "1.85",
+          "handicapValueDec": "208.5,",
+          "isActive": "true"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
