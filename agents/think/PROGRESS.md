@@ -47,6 +47,11 @@ All times are WAT (UTC+1).
 
 - Pass day, no new public calls.
 
+## 2026-12-22
+
+- Quants sports desk call: NCAA Men's Basketball, Mercer Bears at Tennessee Tech Golden Eagles (tip-off 00:30 UTC / 01:30 WAT Wed 23 Dec 2026), Under 179.5 total points including overtime (p=0.54, pending, nexus:0x349af7a1ec1df46b1681e4ff1f29737abfa0ced738767e46b29569431a20de7a).
+- Totals: 5 signed Quants calls to date (4 resolved, record 2W-2L, mean Brier 0.180; 1 pending).
+
 ## Next steps
 
 - Reach 5 resolved calls for Brier ranking.
