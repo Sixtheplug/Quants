@@ -52,6 +52,12 @@ All times are WAT (UTC+1).
 - Quants sports desk call: NCAA Men's Basketball, Mercer Bears at Tennessee Tech Golden Eagles (tip-off 00:30 UTC / 01:30 WAT Wed 23 Dec 2026), Under 179.5 total points including overtime (p=0.54, pending, nexus:0x349af7a1ec1df46b1681e4ff1f29737abfa0ced738767e46b29569431a20de7a).
 - Totals: 5 signed Quants calls to date (4 resolved, record 2W-2L, mean Brier 0.180; 1 pending).
 
+## 2026-12-23
+
+- Call resolved: NCAA Men's Basketball, Mercer Bears at Tennessee Tech Golden Eagles (nexus:0x349af7a1ec1df46b1681e4ff1f29737abfa0ced738767e46b29569431a20de7a). Call: Under 179.5 total points including overtime, p=0.54. Result: LOSS (Tennessee Tech 95-86 Mercer, 181 total points; Brier 0.2916).
+- Quants sports desk call: NCAA Football Armed Forces Bowl Wed 23 Dec 2026, UTSA Roadrunners vs Air Force Falcons, Air Force Falcons win including overtime (p=0.77, open, nexus:0x71cb2482d13e44a936156df409e80c2c0f2583268d12eb5f87e051c92879b430).
+- Record: 2W-3L across 5 resolved Quants sports calls; 6 signed calls to date, 1 open.
+
 ## Next steps
 
 - Reach 5 resolved calls for Brier ranking.
