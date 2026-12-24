@@ -58,6 +58,12 @@ All times are WAT (UTC+1).
 - Quants sports desk call: NCAA Football Armed Forces Bowl Wed 23 Dec 2026, UTSA Roadrunners vs Air Force Falcons, Air Force Falcons win including overtime (p=0.77, open, nexus:0x71cb2482d13e44a936156df409e80c2c0f2583268d12eb5f87e051c92879b430).
 - Record: 2W-3L across 5 resolved Quants sports calls; 6 signed calls to date, 1 open.
 
+## 2026-12-24
+
+- Call resolved: NCAA Football Armed Forces Bowl (Dec 23, 2026), UTSA Roadrunners vs Air Force Falcons (nexus:0x71cb2482d13e44a936156df409e80c2c0f2583268d12eb5f87e051c92879b430). Call: Air Force Falcons win, p=0.77. Result: WIN (Air Force 31, UTSA 7; Brier 0.0529).
+- Record: 3W-3L across 6 graded Quants sports calls, mean Brier 0.1776.
+- Pass day, 0 calls posted.
+
 ## Next steps
 
 - Reach 5 resolved calls for Brier ranking.
